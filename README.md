@@ -68,8 +68,9 @@ This repository now includes modern GitHub Actions workflows that demonstrate ad
 | `pages.yml` | Automatically deploys the `docs/` folder to **GitHub Pages** |
 | `reusable-validate.yml` | Example of a **Reusable Workflow** that other repositories can call |
 
-
 See [`.github/workflows/README.md`](.github/workflows/README.md) for detailed usage instructions.
+
+> **CI Test Note:** This small README update was made to verify that the CI workflow triggers and runs correctly.
 
 ---
 
