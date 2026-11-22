@@ -7,15 +7,16 @@ on:
       - '**.md'
       - 'docs/**'
       - '.github/workflows/**'
+      - '.markdownlint-cli2.jsonc'
   pull_request:
     branches: [main]
     paths:
       - '**.md'
       - 'docs/**'
       - '.github/workflows/**'
-  workflow_dispatch:  # Allow manual run
+      - '.markdownlint-cli2.jsonc'
+  workflow_dispatch:
 
-# Cancel outdated runs on the same branch/PR
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -24,7 +25,6 @@ permissions:
   contents: read
 
 jobs:
-  # Job 1: Lint Markdown files
   lint-markdown:
     name: Lint Markdown
     runs-on: ubuntu-latest
@@ -39,7 +39,6 @@ jobs:
             **/*.md
             !**/node_modules/**
 
-  # Job 2: Validate HTML (simple check)
   validate-html:
     name: Validate HTML
     runs-on: ubuntu-latest
@@ -51,7 +50,6 @@ jobs:
         run: |
           echo "Checking docs/index.html..."
           if [ -f docs/index.html ]; then
-            # Basic checks
             grep -q "<!DOCTYPE html>" docs/index.html && echo "✅ DOCTYPE found"
             grep -q "<html" docs/index.html && echo "✅ <html> tag found"
             grep -q "</html>" docs/index.html && echo "✅ Closing </html> found"
@@ -60,7 +58,6 @@ jobs:
             echo "No docs/index.html found (skipping)"
           fi
 
-  # Job 3: Summary (runs only if previous jobs succeed)
   summary:
     name: CI Summary
     needs: [lint-markdown, validate-html]
