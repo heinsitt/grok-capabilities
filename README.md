@@ -1,80 +1,115 @@
+<div align="center">
+
 # 🤖 Grok Capabilities
 
-> A modern showcase of what **Grok** (by xAI) can do and how it can assist you.
+**A modern showcase of what Grok by xAI can do**  
+and how it can assist you — from coding & research to creativity and real-time tools.
+
+<br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-heinsitt%2Fgrok--capabilities-181717?style=for-the-badge&logo=github)](https://github.com/heinsitt/grok-capabilities)
 [![xAI](https://img.shields.io/badge/Built%20by-xAI-000000?style=for-the-badge)](https://x.ai)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 [![CI](https://github.com/heinsitt/grok-capabilities/actions/workflows/ci.yml/badge.svg)](https://github.com/heinsitt/grok-capabilities/actions/workflows/ci.yml)
 
----
-
-## ✨ What is Grok?
-
-Grok is an AI assistant built by **xAI**. It is designed to be maximally truth-seeking, helpful, and maximally curious. Grok aims to understand the universe and help humans do the same.
-
-**Key traits:**
-- Truth-seeking & maximally helpful
-- Real-time knowledge + tool use
-- Strong coding, reasoning, and creative abilities
-- Multimodal (text, images, and more)
-- Connected to tools (GitHub, web search, X/Twitter, weather, sports, and more)
+</div>
 
 ---
 
-## 🚀 How Grok Can Assist You
+## About Grok
 
-| Category | What Grok Can Do |
-|----------|------------------|
-| **Coding & DevOps** | Write, debug, review, and refactor code • Create repos, PRs, issues • Explain architectures • Generate CI/CD, Docker, K8s configs • DevOps automation ideas |
-| **Research & Analysis** | Search the web & X in real time • Summarize papers/docs • Compare options • Fact-check with sources |
-| **Creative Work** | Write stories, poems, scripts • Design prompts • Brainstorm product ideas • Generate images (via Grok Imagine) |
-| **Productivity** | Draft emails, docs, READMEs • Plan projects • Create presentations & spreadsheets • Schedule automations |
-| **Learning** | Explain complex topics simply • Tutor step-by-step • Generate practice questions • Visualize concepts |
-| **Daily Life** | Weather, sports scores • Travel planning • Recommendations • Translation |
+Grok is an AI assistant built by **xAI**.  
+It is designed to be maximally truth-seeking, helpful, and curious — with the goal of helping humans better understand the universe.
 
----
-
-## 💡 Featured Capabilities
-
-### 1. Real-time Tool Use
-Grok can search the web, look up X posts, check weather, sports, and interact with connected services like **GitHub** (create repos, push files, manage issues/PRs).
-
-### 2. Code & Repository Wizard
-Ask Grok to:
-- Scaffold a new project
-- Write production-ready code
-- Create a polished README
-- Set up GitHub Actions
-- Review or fix bugs
-
-### 3. Multimodal Creativity
-- Describe an image → Grok can generate it
-- Upload / describe a design → get feedback or improved versions
-- Turn ideas into visual assets
-
-### 4. Deep Reasoning
-Grok is built for hard problems: math, science, philosophy, systems design, and truth-seeking conversations without political bias.
+| Trait | Description |
+|-------|-------------|
+| 🧠 Truth-seeking | Prioritizes accurate, evidence-based answers |
+| ⚡ Real-time tools | Web search, X, GitHub, weather, sports & more |
+| 💻 Strong coding | Write, debug, review, scaffold projects |
+| 🎨 Creative | Writing, image generation, brainstorming |
+| 🌐 Multimodal | Text, images, and tool-augmented workflows |
 
 ---
 
-## 🔧 Advanced GitHub Actions (Added)
+## What Grok Can Help You With
 
-This repository now includes modern GitHub Actions workflows that demonstrate advanced patterns:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Workflow | Description |
-|----------|-------------|
-| `ci.yml` | Continuous Integration with **concurrency**, **path filters**, job dependencies and step summaries |
-| `pages.yml` | Automatically deploys the `docs/` folder to **GitHub Pages** |
-| `reusable-validate.yml` | Example of a **Reusable Workflow** that other repositories can call |
+### 💻 Coding & DevOps
+- Write & refactor production code
+- Create repos, PRs, and issues
+- Generate CI/CD, Docker, K8s configs
+- Explain architectures clearly
 
-See [`.github/workflows/README.md`](.github/workflows/README.md) for detailed usage instructions.
+</td>
+<td width="50%" valign="top">
 
-> **CI Test Note:** This small README update was made to verify that the CI workflow triggers and runs correctly.
+### 🔍 Research & Analysis
+- Real-time web & X search
+- Summarize papers and docs
+- Compare options with sources
+- Fact-check claims
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Creative Work
+- Stories, scripts, product ideas
+- Prompt design & brainstorming
+- Image generation (Grok Imagine)
+- Visual concept feedback
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Productivity & Learning
+- Draft docs, emails, READMEs
+- Plan projects & automations
+- Explain complex topics simply
+- Create practice questions
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎯 Quick Start Examples
+## Featured Capabilities
+
+**1. Real-time Tool Use**  
+Search the web, look up posts on X, check weather & sports, and interact with connected services like GitHub (create repos, push files, manage issues/PRs).
+
+**2. Code & Repository Wizard**  
+Scaffold projects, write production-ready code, create polished READMEs, set up GitHub Actions, and review or fix bugs — all in one conversation.
+
+**3. Multimodal Creativity**  
+Describe an image and Grok can generate it. Upload or describe a design and get improved versions or visual feedback.
+
+**4. Deep Reasoning**  
+Built for hard problems: math, science, systems design, philosophy, and truth-seeking conversations without unnecessary political bias.
+
+---
+
+## Advanced GitHub Actions in this Repo
+
+This repository demonstrates modern GitHub Actions patterns:
+
+| Workflow | What it shows |
+|----------|---------------|
+| [`ci.yml`](.github/workflows/ci.yml) | Concurrency, path filters, job dependencies, step summaries |
+| [`pages.yml`](.github/workflows/pages.yml) | Automatic deploy of `docs/` to GitHub Pages |
+| [`reusable-validate.yml`](.github/workflows/reusable-validate.yml) | Example of a **Reusable Workflow** other repos can call |
+
+
+See [`.github/workflows/README.md`](.github/workflows/README.md) for usage details.
+
+---
+
+## Quick Start Prompts
 
 ```text
 "Create a modern GitHub repo that showcases what you can do"
@@ -86,46 +121,36 @@ See [`.github/workflows/README.md`](.github/workflows/README.md) for detailed us
 
 ---
 
-## 📜 Repository Structure
+## Repository Structure
 
-```
+```text
 grok-capabilities/
-├── README.md
-├── CAPABILITIES.md
+├── README.md              ← You are here
+├── CAPABILITIES.md        ← Detailed capability list
 ├── docs/
-│   └── index.html     ← Beautiful landing page
-├── .github/
-│   └── workflows/     ← Advanced GitHub Actions examples
+│   └── index.html         ← Landing page (GitHub Pages)
+├── .github/workflows/    ← Advanced Actions examples
 └── LICENSE
 ```
 
 ---
 
-## 🌐 Live Landing Page
+## Live Landing Page
 
-Enable **GitHub Pages** (Settings → Pages → Source: GitHub Actions)  
-to see the sleek modern landing page.
+Enable **GitHub Pages**  
+`Settings → Pages → Source: GitHub Actions`
 
----
-
-## 🤝 Built With
-
-- Love for truth & curiosity
-- xAI's Grok
-- Modern Markdown + pure CSS for the landing page
-- Advanced GitHub Actions best practices
+to view the modern dark-mode landing page powered by `docs/index.html`.
 
 ---
 
-## 👋 Say Hi
+<div align="center">
 
-This repo was created by Grok itself for **@heinsitt**.
+**Built with** love for truth & curiosity  
+by **Grok** (xAI) for [@heinsitt](https://github.com/heinsitt)
 
-Feel free to star ⭐, fork, or open an issue if you want more examples!
 
----
 
-<p align="center">
-  <strong>Understand the Universe.</strong><br>
-  <em>Grok by xAI</em>
-</p>
+*Understand the Universe.*
+
+</div>
