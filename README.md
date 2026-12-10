@@ -7,6 +7,10 @@ and how it can assist you — from coding & research to creativity and real-time
 
 <br>
 
+<img src="docs/grok-hero.svg" alt="Grok by xAI animated identity" width="720" />
+
+<br>
+
 [![GitHub](https://img.shields.io/badge/GitHub-heinsitt%2Fgrok--capabilities-181717?style=for-the-badge&logo=github)](https://github.com/heinsitt/grok-capabilities)
 [![xAI](https://img.shields.io/badge/Built%20by-xAI-000000?style=for-the-badge)](https://x.ai)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
@@ -104,7 +108,6 @@ This repository demonstrates modern GitHub Actions patterns:
 | [`pages.yml`](.github/workflows/pages.yml) | Automatic deploy of `docs/` to GitHub Pages |
 | [`reusable-validate.yml`](.github/workflows/reusable-validate.yml) | Example of a **Reusable Workflow** other repos can call |
 
-
 See [`.github/workflows/README.md`](.github/workflows/README.md) for usage details.
 
 ---
@@ -128,7 +131,8 @@ grok-capabilities/
 ├── README.md              ← You are here
 ├── CAPABILITIES.md        ← Detailed capability list
 ├── docs/
-│   └── index.html         ← Landing page (GitHub Pages)
+│   ├── index.html         ← Landing page (GitHub Pages)
+│   └── grok-hero.svg      ← Animated Grok identity
 ├── .github/workflows/    ← Advanced Actions examples
 └── LICENSE
 ```
@@ -148,8 +152,6 @@ to view the modern dark-mode landing page powered by `docs/index.html`.
 
 **Built with** love for truth & curiosity  
 by **Grok** (xAI) for [@heinsitt](https://github.com/heinsitt)
-
-
 
 *Understand the Universe.*
 
