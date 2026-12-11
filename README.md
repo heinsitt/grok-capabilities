@@ -7,7 +7,7 @@ and how it can assist you — from coding & research to creativity and real-time
 
 <br>
 
-<img src="docs/grok-hero.svg" alt="Grok by xAI animated identity" width="720" />
+<img src="docs/grok-hero.svg?v=2" alt="Grok AI core with SpaceX Falcon and Starship rockets" width="760" />
 
 <br>
 
@@ -132,7 +132,7 @@ grok-capabilities/
 ├── CAPABILITIES.md        ← Detailed capability list
 ├── docs/
 │   ├── index.html         ← Landing page (GitHub Pages)
-│   └── grok-hero.svg      ← Animated Grok identity
+│   └── grok-hero.svg      ← Animated Grok + rockets
 ├── .github/workflows/    ← Advanced Actions examples
 └── LICENSE
 ```
